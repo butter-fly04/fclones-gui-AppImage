@@ -1,0 +1,10 @@
+[Desktop Entry]
+Type=Application
+Name=Fclones
+Comment=Finds and removes duplicate files
+Exec=fclones-gui
+Icon=io.github.pkolaczk.Fclones
+Categories=Utility;FileTools;GTK;
+Keywords=duplicate;dedupe;files;
+StartupWMClass=io.github.pkolaczk.Fclones
+Terminal=false
